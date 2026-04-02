@@ -1,4 +1,6 @@
-## Hi there 👋
+Welcome to my GitHub profile! I'm a developer and instructor focused on Java, Typescript, Docker and Cloud Technologies. I'm passionate about transit and education.
+
+Check my LinkedIn for more info about my background: https://www.linkedin.com/in/cfhughes/
 
 <!--
 **cfhughes/cfhughes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
